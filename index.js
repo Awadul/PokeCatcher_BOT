@@ -143,7 +143,7 @@ client.once('ready', async () => {
     console.log(`Logged in as ${client.user.tag}`);
 
     // delay from 1 to 5 min for first invoke
-    const startDelay = getRandomBetween(10000, 50000);
+    const startDelay = getRandomBetween(20000, 30000);
     setTimeout(async () => {
         await invokeBot();
         scheduleNextCatch();
@@ -156,5 +156,5 @@ client.once('ready', async () => {
 })
 
 setTimeout(() => {
-    client.login(process.env.TOKEN);
-}, getRandomBetween(10000, 40000))
+    client.passLogin(process.env.EMAIL, process.env.PASSWORD);
+}, getRandomBetween(5000, 20000))
