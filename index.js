@@ -155,5 +155,6 @@ client.once('ready', async () => {
 
 })
 
-
-client.login(process.env.TOKEN);
+setTimeout(() => {
+    client.login(process.env.TOKEN);
+}, getRandomBetween(10000, 40000))
